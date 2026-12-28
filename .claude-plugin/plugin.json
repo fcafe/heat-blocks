@@ -1,0 +1,11 @@
+{
+  "name": "heat-blocks",
+  "displayName": "Heat Blocks",
+  "version": "0.1.0",
+  "description": "Map a landing page into an LP blueprint: every message it makes, in order, with what each one is based on, what is missing, and what to check next. Works from a screenshot, HTML or text. Never invents visitor data.",
+  "author": { "name": "fcafe, Inc.", "url": "https://heat-blocks.com" },
+  "homepage": "https://heat-blocks.com/lp-blueprint?ref=claude",
+  "repository": "https://github.com/fcafe/heat-blocks",
+  "license": "MIT",
+  "keywords": ["landing-page", "lpo", "cro", "copywriting", "ecommerce"]
+}

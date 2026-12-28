@@ -1,0 +1,8 @@
+{
+  "name": "heat-blocks",
+  "description": "Landing page tools from the makers of Heat Blocks.",
+  "owner": { "name": "fcafe, Inc." },
+  "plugins": [
+    { "name": "heat-blocks", "source": "./", "description": "Map a landing page into an ordered list of its messages, with evidence, gaps and things to test." }
+  ]
+}
